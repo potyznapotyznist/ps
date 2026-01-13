@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Онлайн-сервіси для роботи з текстом — ПЗ для роботи з текстом</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .tool-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 22px;
+            margin: 28px 0;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.09);
+        }
+        .tool-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 16px;
+        }
+        .tool-header h3 {
+            margin: 0;
+            color: #0066cc;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin: 18px 0;
+        }
+        .pros { color: #006600; }
+        .cons { color: #880000; }
+        .gallery-tools {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        .gallery-tools img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Онлайн-сервіси для роботи з текстом</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="text-editors.html">Текстові редактори</a></li>
+            <li><a href="ide.html">Середовища розробки</a></li>
+            <li><a href="office.html">Офісні пакети</a></li>
+            <li><a href="online-tools.html">Онлайн-сервіси</a></li>
+            <li><a href="specialized.html">Спеціалізоване ПЗ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <p style="font-size:1.15em; margin:0 0 40px 0; color:#444;">
+            Онлайн-інструменти — це сервіси в браузері, які допомагають писати краще, перекладати, перевіряти, структурувати текст 
+            без встановлення програм. Більшість з них мають безкоштовні версії.
+        </p>
+
+        <!-- Grammarly -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>Grammarly</h3>
+            </div>
+            <p>Найпопулярніший онлайн-помічник для перевірки граматики, стилю, орфографії та тону тексту.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Плюси:</strong>
+                    <ul>
+                        <li>Дуже точна перевірка англійською (і покращується українською)</li>
+                        <li>Плагіни для браузера, Word, Google Docs</li>
+                        <li>Пропозиції щодо ясності та тону</li>
+                        <li>Темний режим</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Мінуси:</strong>
+                    <ul>
+                        <li>Повний функціонал тільки в платній версії</li>
+                        <li>Іноді надто «прискіпливий» до стилю</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <img src="https://windows-cdn.softpedia.com/screenshots/Grammarly-Dark-for-Chrome_1.png" alt="Grammarly в темному режимі — інтерфейс перевірки">
+                <img src="https://nighteye.app/wp-content/uploads/2022/06/Grammarly-dark-mode.png" alt="Grammarly dark mode приклад редагування">
+            </div>
+        </div>
+
+        <!-- DeepL -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>DeepL Translator</h3>
+            </div>
+            <p>Найкращий онлайн-перекладач 2025–2026 років за якістю природності тексту.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Плюси:</strong>
+                    <ul>
+                        <li>Найприродніші переклади (особливо EN/DE/FR → UA)</li>
+                        <li>Підтримка документів (.docx, .pdf)</li>
+                        <li>Безкоштовна версія дуже потужна</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Мінуси:</strong>
+                    <ul>
+                        <li>Менше мов порівняно з Google Translate</li>
+                        <li>Обмеження на обсяг у безкоштовній версії</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <img src="https://static-assets.codecademy.com/how-to-translate-with-deepl/glossary-output-1.png" alt="DeepL — приклад перекладу тексту">
+                <img src="https://crowdin.com/blog/_astro/deepl-transaltor-interface.CTGj_cjQ_18U7kh.webp" alt="DeepL інтерфейс перекладача">
+            </div>
+        </div>
+
+        <!-- Notion -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>Notion</h3>
+            </div>
+            <p>Універсальний онлайн-редактор тексту + база знань + планувальник + wiki в одному.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Плюси:</strong>
+                    <ul>
+                        <li>Дуже гнучкий (блоки, бази даних, таблиці)</li>
+                        <li>Спільна робота в реальному часі</li>
+                        <li>Шаблони для всього</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Мінуси:</strong>
+                    <ul>
+                        <li>Може бути надто повільним при великій кількості сторінок</li>
+                        <li>Потрібен інтернет</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <img src="https://cdn.macstories.net/cleanshot-2025-12-30-at-10-46-41-2x-1767109805662.png" alt="Notion — сучасний робочий простір з текстом">
+                <img src="https://www.eesel.ai/_next/image?url=https%3A%2F%2Fwebsite-cms.eesel.ai%2Fwp-content%2Fuploads%2F2025%2F08%2F01-Notion-review-showing-pages-blocks-and-databases.png&w=1680&q=100" alt="Notion — приклад сторінки з блоками та текстом">
+            </div>
+        </div>
+
+        <div style="text-align:center; margin:60px 0 40px 0;">
+            <a href="specialized.html" class="button">Далі: Спеціалізоване ПЗ для тексту →</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2025–2026 — Огляд інструментів для роботи з текстом</p>
+    </footer>
+
+</body>
+</html>

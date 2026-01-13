@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Середовища розробки (IDE) — ПЗ для роботи з текстом</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .ide-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 22px;
+            margin: 28px 0;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.09);
+        }
+        .ide-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 16px;
+        }
+        .ide-header h3 {
+            margin: 0;
+            color: #0066cc;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin: 18px 0;
+        }
+        .pros { color: #006600; }
+        .cons { color: #880000; }
+        .gallery-ide {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 22px;
+            margin: 25px 0;
+        }
+        .gallery-ide img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+        .gallery-ide figcaption {
+            text-align: center;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Середовища розробки (IDE)</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="text-editors.html">Текстові редактори</a></li>
+            <li><a href="ide.html">Середовища розробки</a></li>
+            <li><a href="office.html">Офісні пакети</a></li>
+            <li><a href="online-tools.html">Онлайн-сервіси</a></li>
+            <li><a href="specialized.html">Спеціалізоване ПЗ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <p style="font-size:1.15em; margin:0 0 40px 0; color:#444;">
+            Повноцінні <strong>IDE</strong> — це комплексні середовища для програмістів з потужним автодоповненням, 
+            дебагером, інтеграцією Git, рефакторингом та багатьом іншим.
+        </p>
+
+        <!-- Visual Studio -->
+        <div class="ide-card">
+            <div class="ide-header">
+                <h3>Microsoft Visual Studio</h3>
+            </div>
+            <p>Найпотужніше середовище для .NET, C++, C# та розробки під Windows.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Плюси:</strong>
+                    <ul>
+                        <li>Найкращий дебагер</li>
+                        <li>Глибока інтеграція з Azure та Windows</li>
+                        <li>Велика кількість інструментів «з коробки»</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Мінуси:</strong>
+                    <ul>
+                        <li>Дуже важкий (~10+ ГБ)</li>
+                        <li>Повільний на слабких ПК</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-ide">
+                <figure>
+                    <img src="https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2023/05/a-design-mock-of-the-new-visual-studio-ui-in-dark.png" alt="Visual Studio — новий темний інтерфейс">
+                    <figcaption>Оновлений темний інтерфейс Visual Studio (2023–2025+)</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://preview.redd.it/was-this-a-sneak-peak-of-vs-2025-or-is-it-just-a-theme-v0-3fqm22ima92e1.jpeg?auto=webp&s=eb35b8615004adbede79d867252bf5ee90881460" alt="Visual Studio 2025 preview dark theme">
+                    <figcaption>Потенційний вигляд Visual Studio 2025 (темна тема)</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- IntelliJ IDEA -->
+        <div class="ide-card">
+            <div class="ide-header">
+                <h3>IntelliJ IDEA</h3>
+            </div>
+            <p>«Золотий стандарт» для Java, Kotlin, але чудово працює і з іншими мовами.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Плюси:</strong>
+                    <ul>
+                        <li>Найкраще автодоповнення та рефакторинг</li>
+                        <li>Відмінна підтримка Spring, Maven, Gradle</li>
+                        <li>Сучасний та зручний інтерфейс</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Мінуси:</strong>
+                    <ul>
+                        <li>Вимагає багато RAM</li>
+                        <li>Ultimate-версія платна</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-ide">
+                <figure>
+                    <img src="https://plugins.jetbrains.com/files/19348/screenshot_bcf266ab-75a0-44e3-bb95-ebb3711754f3" alt="IntelliJ IDEA True Dark Theme">
+                    <figcaption>IntelliJ IDEA у глибокій темній темі (True Dark)</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://plugins.jetbrains.com/files/27905/screenshot_e15a4b06-82a5-43a9-9b77-765f0cb2fe76" alt="IntelliJ IDEA Dark Cool Theme">
+                    <figcaption>Стильна темна тема Dark Cool в IntelliJ</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- PyCharm -->
+        <div class="ide-card">
+            <div class="ide-header">
+                <h3>PyCharm</h3>
+            </div>
+            <p>Найкраще середовище для Python — від скриптів

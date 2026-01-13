@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Онлайн-сервіси для роботи з текстом</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .tool-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 24px;
+            margin: 30px 0;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+        .tool-header h3 {
+            margin: 0 0 12px 0;
+            color: #0066cc;
+            font-size: 1.5em;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .pros { color: #006600; }
+        .cons { color: #880000; }
+        .gallery-tools {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 24px;
+            margin: 28px 0;
+        }
+        .gallery-tools img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.14);
+        }
+        .gallery-tools figcaption {
+            text-align: center;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 8px;
+        }
+        .note {
+            background: #e7f3ff;
+            border-left: 5px solid #0066cc;
+            padding: 14px 18px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Онлайн-сервіси для роботи з текстом</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="text-editors.html">Текстові редактори</a></li>
+            <li><a href="ide.html">Середовища розробки</a></li>
+            <li><a href="office.html">Офісні пакети</a></li>
+            <li><a href="online-tools.html">Онлайн-сервіси</a></li>
+            <li><a href="specialized.html">Спеціалізоване ПЗ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <p style="font-size:1.18em; line-height:1.5; margin:0 0 45px 0; color:#333;">
+            Сервіси, які працюють прямо в браузері — без встановлення програм.<br>
+            У 2026 році це один з найшвидших способів покращити текст, перекласти, перевірити або організувати нотатки.
+        </p>
+
+        <!-- Grammarly -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>Grammarly</h3>
+            </div>
+            <p>Найвідоміший онлайн-помічник для перевірки граматики, стилю, орфографії, пунктуації та тону.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Переваги:</strong>
+                    <ul>
+                        <li>Найкраща перевірка англійською, суттєво покращилася українська</li>
+                        <li>Розширення для браузера, Word, Google Docs</li>
+                        <li>Пропозиції щодо ясності, тону, плагіату</li>
+                        <li>Темний режим та зручний інтерфейс</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Недоліки:</strong>
+                    <ul>
+                        <li>Більшість просунутих функцій — тільки в Premium</li>
+                        <li>Іноді надмірно «виправляє» авторський стиль</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <figure>
+                    <img src="https://nighteye.app/wp-content/uploads/2022/06/Grammarly-dark-mode.png" alt="Grammarly у темному режимі">
+                    <figcaption>Grammarly в браузері з темним режимом</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://www.turnoffthelights.com/support/wp-content/uploads/2022/07/grammarly-dark-mode-with-free-turn-off-the-lights-browser-extension-1024x550.png.webp" alt="Grammarly dark mode extension">
+                    <figcaption>Grammarly з активованим dark mode через розширення</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- DeepL -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>DeepL</h3>
+            </div>
+            <p>Найякісніший онлайн-перекладач за природністю мови (особливо актуально в 2026 році).</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Переваги:</strong>
+                    <ul>
+                        <li>Найприродніші переклади українською серед усіх сервісів</li>
+                        <li>Переклад документів (.docx, .pdf, .pptx)</li>
+                        <li>Безкоштовна версія дуже потужна</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Недоліки:</strong>
+                    <ul>
+                        <li>Менше мов, ніж у Google Translate</li>
+                        <li>Обмеження на обсяг у безкоштовному режимі</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <figure>
+                    <img src="https://static-assets.codecademy.com/how-to-translate-with-deepl/glossary-output-1.png" alt="DeepL інтерфейс перекладу">
+                    <figcaption>DeepL — приклад перекладу тексту</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://user-images.githubusercontent.com/81011038/228805991-3078c003-dc00-4eb2-be52-59902b0bc8a0.png" alt="DeepL GUI клієнт темний режим">
+                    <figcaption>DeepL у темному інтерфейсі (приклад десктоп-клієнта)</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- Notion -->
+        <div class="tool-card">
+            <div class="tool-header">
+                <h3>Notion</h3>
+            </div>
+            <p>Універсальний онлайн-редактор + база знань + планер + вікі в одному місці.</p>
+
+            <div class="pros-cons">
+                <div class="pros">
+                    <strong>Переваги:</strong>
+                    <ul>
+                        <li>Надзвичайно гнучкий (блоки, бази даних, календарі)</li>
+                        <li>Реальне спільне редагування</li>
+                        <li>Історія версій, коментарі, згадки</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <strong>Недоліки:</strong>
+                    <ul>
+                        <li>Може сповільнюватися при дуже великій базі</li>
+                        <li>Потрібен постійний інтернет</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="gallery-tools">
+                <figure>
+                    <img src="https://matthiasfrank.de/wp-content/uploads/Notion-Dark-Mode-for-Sites-1920x1154.jpg" alt="Notion dark mode workspace">
+                    <figcaption>Notion у темному режимі — приклад робочого простору</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://assets.ycodeapp.com/assets/app18525/Images/f5jk8x3v62r0id52ICGIQSiwIxniM9HVmEqmdzFo.webp" alt="Notion dark theme template">
+                    <figcaption>Сучасний темний шаблон Notion для нотаток та тексту</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="note">
+            <strong>Порада 2026 року:</strong> комбінація Grammarly + DeepL + Notion покриває 90% повсякденних потреб у роботі з текстом без встановлення жодної програми.
+        </div>
+
+        <div style="text-align:center; margin:70px 0 50px 0;">
+            <a href="specialized.html" class="button" style="font-size:1.1em; padding:14px 32px;">
+                Далі: Спеціалізоване ПЗ для письменників →
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2025–2026 — Огляд сучасних інструментів для роботи з текстом</p>
+    </footer>
+
+</body>
+</html>
